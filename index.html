@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/rocket.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-logo">
+            <img src="img/rocket.svg" alt="rocket-logo" class="rocket-logo">
+            <h1 class="header__title">to<span>do</span></h1>
+        </div>
+    </header>
+
+    <div class="new-task">
+        <input type="text" id="todo-input" placeholder="Add a new task">
+        <button id="addTaskBtn">Add<img src="img/plus.svg" alt="plus icon" class="plus"></button>
+    </div>
+
+    <section class="tasks">
+        <div class="tasks-info">
+            <div class="done">
+                <p>Done</p>
+                <p id="done-counter" class="counter">0</p>
+            </div>
+
+            <div class="select">
+                <ul id="status-list" class="status-list dn">
+                    <li class="status" data-filter="all">All</li>
+                    <li class="status" data-filter="active">Active</li>
+                    <li class="status" data-filter="completed">Completed</li>
+                </ul>
+
+                <button type="button" id="select-btn" class="select-btn">
+                    <span id="select-btn-value">All</span>
+                    <span id="arrow">▼</span>
+                </button>
+            </div>            
+        </div>
+
+        <div class="task-list" id="taskList"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
