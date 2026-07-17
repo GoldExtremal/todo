@@ -101,22 +101,12 @@ body {
     margin-bottom: 24px;
 }
 
-/* .created {
-    display: flex;
-}
-
-.created :first-child {
-    color: #4EA8DE;
-    font-weight: 700;
-} */
-
 .done {
     display: flex;
 }
 
 .done :first-child {
     color: #4EA8DE;
-    /* color: #8284FA; */
     font-weight: 700;
 }
 
